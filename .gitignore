@@ -1,0 +1,38 @@
+# ===== OS / Editor =====
+.DS_Store
+Thumbs.db
+
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+.classpath
+.project
+.settings/
+
+# ===== Java / Maven =====
+*.class
+*.log
+
+/backend/target/
+
+# ===== Node / React =====
+/frontend/node_modules/
+/frontend/build/
+/frontend/dist/
+
+# Generated CSS (local experiments)
+/frontend/test-output.css
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ===== Env files (never commit secrets) =====
+.env
+.env.*
+**/.env
+**/.env.*
